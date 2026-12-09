@@ -18,6 +18,7 @@ Level rule: 1 piece of evidence = Working knowledge, 2–3 = Applied, 4+ = Profi
 | Power Query | 2 | Applied | reference, live_test |
 | Snowflake | 2 | Applied | cert |
 | SQL | 2 | Applied | live_test, github |
+| Data erasure | 1 | Working knowledge | reference |
 | Git and GitHub | 1 | Working knowledge | github |
 | GitHub Actions | 1 | Working knowledge | github |
 | Human resources | 1 | Working knowledge | cert |

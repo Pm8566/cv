@@ -395,3 +395,12 @@
   proof_url: https://github.com/Pm8566/sql-phone-practice
   date_verified: '2026-11-10'
   status: on_cv
+
+- id: travelled-to-koln-to-run-an-offsite-driv
+  section: projects
+  skills: [Data erasure]
+  claim_text: Travelled to Koln to run an offsite drive erasure for a large company in their data center
+  proof_type: reference
+  proof_url: ''
+  date_verified: 2026-12-09
+  status: on_cv
