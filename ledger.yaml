@@ -284,6 +284,18 @@
   status: removed
   note: Paul decided 7 Nov 2026 this is a personal tool, not a portfolio project. Never goes on the CV.
 
+- id: qual-ai-practitioner
+  section: qualifications
+  skills:
+  - AI
+  - Prompt engineering
+  claim_text: AI Practitioner badge, Iron Mountain (Udemy Business), Nov 2026
+  proof_type: cert
+  proof_url: ''
+  date_verified: 2026-11-23
+  status: on_cv
+  note: Approved by Paul 23 Nov, applied 10 Dec. Verified Open Badge in the company Udemy account; PNG downloaded. Add a public badge-wallet link later.
+
 - id: qual-cipd
   section: qualifications
   skills:

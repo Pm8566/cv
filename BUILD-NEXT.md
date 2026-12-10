@@ -22,5 +22,6 @@ _Generated from `ledger.yaml` by `build/cv.js`. Don't edit by hand._
 ## On the CV but missing a public proof link
 
 - **skill-snowflake** (cert): Add the Credly badge links
+- **qual-ai-practitioner** (cert): Approved by Paul 23 Nov, applied 10 Dec. Verified Open Badge in the company Udemy account; PNG downloaded. Add a public badge-wallet link later.
 - **qual-cipd** (cert): Certificate at home; read the exact year off it (~2019).
 - **qual-snowflake** (cert): Add the Credly badge links
